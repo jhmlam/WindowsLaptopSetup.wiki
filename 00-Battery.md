@@ -1,3 +1,5 @@
+We aim at high life-expectancy (maximizing number of charge cycle in lifetime) and long-service hour per day
+
 Battery saving mode
 
 
