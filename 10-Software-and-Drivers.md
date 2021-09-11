@@ -4,6 +4,7 @@
 
 ## Productivity
 ### VSCODE
+https://github.com/microsoft/vscode-jupyter
 ### Anaconda
 ### Solar-Putty
 
