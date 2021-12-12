@@ -1,5 +1,5 @@
 ## Semi-Permanent Storage Principle
-My laptop, like many other recent laptops in the market, is only equipped with a Solid-State-Drive (SSD). There is no Hard-Disk-Drive (HDD) for permanent storage of data. Unlike an HDD, an SSD can only endure a limited number of write-erase cycles also known as program/erase (P/E) cycle. This is because the oxide layer that traps electrons in a NAND flash memory cell will deteriorate when a P/E cycle is completed. In other words, the SSD will eventually become unreliable - it will wear out and ultimately lose its ability to write data, even though there are mechanisms to prevent unsuccessful read after the SSD gone completely worn out. A few implications to ML tasks.
+My laptop, like many other recent laptops in the market, is only equipped with a Solid-State-Drive (SSD). There is no Hard-Disk-Drive (HDD) for permanent storage of data. Unlike an HDD, an SSD can only endure a limited number of [write-erase cycles](https://www.pcmag.com/encyclopedia/term/ssd-write-cycle) also known as [program/erase (P/E) cycle](https://www.compuram.de/blog/en/the-life-span-of-a-ssd-how-long-does-it-last-and-what-can-be-done-to-take-care/). This is because the oxide layer that traps electrons in a NAND flash memory cell will deteriorate when a P/E cycle is completed. In other words, the SSD will eventually become unreliable - it will wear out and ultimately lose its ability to write data, even though there are mechanisms to prevent unsuccessful read after the SSD gone completely worn out. A few implications to ML tasks.
 
 * SSD in general offers faster access to large-volume data compared to HDD. This is a big plus. 
 * SSD is also more shock-resistant compare to a spinning disk drive. Good for a laptop to be used on a bumpy road.
@@ -7,10 +7,11 @@ My laptop, like many other recent laptops in the market, is only equipped with a
 
 ## Creating Temporary Storage
 
-Wait. I have a habit of downloading programs and arxiv papers with nice graphics and making slides for conference and hundreds of revisions of manuscript. My storage demand grows linearly. How to deal with this? A solution is buy oneself a thumb drive 500 GB and make all temporary storage there. This include 
+Wait. I have a habit of downloading programs and arxiv papers with nice graphics and making slides for conference and hundreds of revisions of manuscript. My storage demand grows linearly. How to deal with this? A solution is buy oneself a thumb drive 500 GB and make all temporary storage there. This include many default directories
 
-* Your web browser's default directories - Downloads, Cookies, etc
-* Your email's directory
+* Web browser [Edge](https://support.microsoft.com/en-us/microsoft-edge/change-the-downloads-folder-location-in-microsoft-edge-4049e93b-0ef6-e44f-aca0-7d5f37a39294), including Downloads, Cookies, etc
+* Email [Outlook](https://support.microsoft.com/en-us/topic/by-default-a-new-outlook-data-file-pst-is-created-in-outlook-2010-when-you-add-a-new-pop3-account-fd4c0153-bdaf-471e-0fc9-a26af6ff5f2a), including Downloads, Cache, Search results, etc
+* [Pymol] (https://pymolwiki.org/index.php/PYMOL_PATH), including the very huge structure you downloaded by "fetch" last night! 
 
 A nice tiny thumb drive (pinky drive!) will be [SanDisk 512GB Ultra Fit USB 3.1 Flash Drive - SDCZ430-512G-G46](https://amzn.to/3yhNuBL). This can be plugged into the USB slot 24/7. You should expect this drive to die anytime, so never store anything important there.
 
