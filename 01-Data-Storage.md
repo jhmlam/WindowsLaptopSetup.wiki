@@ -11,8 +11,9 @@ Wait. I have a habit of downloading programs and arxiv papers with nice graphics
 
 * Web browser [Edge](https://support.microsoft.com/en-us/microsoft-edge/change-the-downloads-folder-location-in-microsoft-edge-4049e93b-0ef6-e44f-aca0-7d5f37a39294), including Downloads, Cookies, etc
 * Email [Outlook](https://support.microsoft.com/en-us/topic/by-default-a-new-outlook-data-file-pst-is-created-in-outlook-2010-when-you-add-a-new-pop3-account-fd4c0153-bdaf-471e-0fc9-a26af6ff5f2a), including Downloads, Cache, Search results, etc
-* [Pymol](https://pymolwiki.org/index.php/PYMOL_PATH), including the very huge structure you downloaded by "fetch" last night! 
-* [Zotero](https://forums.zotero.org/discussion/70081/moving-zotero-data-directory), including the data directory storing pdfs.
+* Academia
+* * [Pymol](https://pymolwiki.org/index.php/PYMOL_PATH), including the very huge structure you downloaded by "fetch" last night! 
+* * [Zotero](https://forums.zotero.org/discussion/70081/moving-zotero-data-directory), including the data directory storing pdfs.
 
 A nice tiny thumb drive (pinky drive!) will be [SanDisk 512GB Ultra Fit USB 3.1 Flash Drive - SDCZ430-512G-G46](https://amzn.to/3yhNuBL). This can be plugged into the USB slot 24/7. You should expect this drive to die anytime, so never store anything important there.
 
