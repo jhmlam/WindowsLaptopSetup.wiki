@@ -11,6 +11,7 @@ Wait. I have a habit of downloading programs and arxiv papers with nice graphics
 
 * Web browser [Edge](https://support.microsoft.com/en-us/microsoft-edge/change-the-downloads-folder-location-in-microsoft-edge-4049e93b-0ef6-e44f-aca0-7d5f37a39294), including Downloads, Cookies, etc
 * Email [Outlook](https://support.microsoft.com/en-us/topic/by-default-a-new-outlook-data-file-pst-is-created-in-outlook-2010-when-you-add-a-new-pop3-account-fd4c0153-bdaf-471e-0fc9-a26af6ff5f2a), including Downloads, Cache, Search results, etc
+* Office [Microsoft Office](https://support.microsoft.com/en-us/office/change-save-frequency-and-where-word-autorecovery-files-are-stored-ddd81816-39ff-48f4-989e-8bf1db78b2d9#:~:text=Under%20Personal%20Settings%2C%20select%20File,then%20select%20Open%20or%20Choose.), including word/powerpoint autosave location
 * Academia
 * * [Pymol](https://pymolwiki.org/index.php/PYMOL_PATH), including the very huge structure you downloaded by "fetch" last night! 
 * * [Zotero](https://forums.zotero.org/discussion/70081/moving-zotero-data-directory), including the data directory storing pdfs.
