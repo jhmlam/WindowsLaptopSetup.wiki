@@ -1,6 +1,9 @@
 ## Internet
-### Edge
+### Microsoft Edge
+[Microsoft Edge](https://www.microsoft.com/en-us/edge/features) is a cross-platform web browser created and developed by Microsoft. The Chromium-based Edge replaced Internet Explorer (IE) in Windows 11, as the default web browser. Note that Zotero has an [Edge Extension](https://microsoftedge.microsoft.com/addons/detail/zotero-connector/nmhdhpibnnopknkmonacoephklnflpho) to allow save. Edge also comes with a very handy [inspect element](https://docs.microsoft.com/en-us/microsoft-edge/devtools-guide-chromium/open/?tabs=cmd-Windows) functionality for web-crawling.
+
 ### Firefox
+[Firefox](https://www.mozilla.org/en-US/firefox/features/) is made by Mozilla Corporation, a wholly owned subsidiary of the not-for-profit Mozilla Foundation, and is guided by the principles of the Mozilla Manifesto. I use this as a secondary browser for simple one-off tasks.
 
 ## Productivity
 ### VSCODE
@@ -14,7 +17,12 @@
 [Zotero](https://www.zotero.org/) is a reference manager. It is designed to store, manage, and cite bibliographic references, such as books and articles. In Zotero, each of these references constitutes an item. More broadly, Zotero is a powerful tool for collecting and organizing research information and sources.
 
 ## Subsystem
-### Ubuntu Linux WSL
+### Windows Subsystem for Linux
+[The Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/about) lets developers run a GNU/Linux environment -- including most command-line tools, utilities, and applications -- directly on Windows, unmodified, without the overhead of a traditional virtual machine or dualboot setup. You can choose your favorite GNU/Linux distributions from the Microsoft Store, 
+run common command-line tools, bash shell scripts and GNU/Linux command-line applications, install additional software using your own GNU/Linux distribution package manager e.g. sudo apt-get in ubuntu, 
+invoke Windows applications using a Unix-like command-line shell and vice versa.
+
+
 
 ## Remote Control
 ### Teamviewer
