@@ -31,6 +31,7 @@ invoke Windows applications using a Unix-like command-line shell and vice versa.
 [Zotero](https://www.zotero.org/) is a reference manager. It is designed to store, manage, and cite bibliographic references, such as books and articles. In Zotero, each of these references constitutes an item. More broadly, Zotero is a powerful tool for collecting and organizing research information and sources.
 ### Slack
 ### Line
+### Telegram
 
 ## Remote Control
 ### Teamviewer
