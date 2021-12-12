@@ -7,6 +7,7 @@
 https://github.com/microsoft/vscode-jupyter
 ### Anaconda
 ### Solar-Putty
+### WinScp
 
 ## Subsystem
 ### Ubuntu Linux WSL
