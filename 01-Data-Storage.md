@@ -20,3 +20,6 @@ Wait. I have a habit of downloading programs and arxiv papers with nice graphics
 A nice tiny thumb drive (pinky drive!) will be [SanDisk 512GB Ultra Fit USB 3.1 Flash Drive - SDCZ430-512G-G46](https://amzn.to/3yhNuBL). This can be plugged into the USB slot 24/7. You should expect this drive to die anytime, so never store anything important there.
 
 How about documents, slides, etc? These has to be stored somewhere safer, right? I would suggest Microsoft's cloud drive.
+
+## Creating Symbolic Link
+I also realise in Win 10, we can create [symbolic link](https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/mklink). This makes life easier as we no longer need to edit pointers. 
