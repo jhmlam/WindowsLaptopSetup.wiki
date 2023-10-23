@@ -32,6 +32,22 @@ I also realise in Win 10, we can create [symbolic link](https://docs.microsoft.c
 
 * Disabling Superfetch helps reduce writing to the drive. Superfetch: This is a technology, first introduced in Windows Vista, that allows Windows to more efficiently manage system memory and preload frequently accessed data and applications into the memory for faster performance. However, this process requires Superfetch's cache to be written on the drive and updated regularly, which increases the amount of writing to the drive. If your computer uses a hard drive, Superfetch is useful. For an SSD, however, it's not necessary and only wastes the drive's P/E cycles. To disable Superfetch, run the Windows Powershell as mentioned above and execute the `services.msc` command. This will open the Services utility. `Step 3: Double-click the SysMain option when the Services console appears, then click the Stop button. Step 4: Then choose Disabled from the dropdown menu next to Startup type by clicking it.` On terminal `sc stop “SysMain” & sc config “SysMain” start=disabled`
 
+
+* The Page File's size tends to change dynamically, resulting in frequent writing to the drive, which, again, is not good for an SSD. So if you use a computer with 8GB of RAM or more, and you generally don't run lots of concurrent programs, it might be a good idea to turn off Page File completely. However, the best practice is to set it at a fixed size recommended by the system. Or if you're on a desktop with an SSD as its primary drive and a secondary hard drive, it's best to move the Page File to the hard drive and disable it on the SSD.
+
+```
+•	Advanced System Settings > Choose Advanced tab
+•	Click on the top Settings... button (under the Performance section)
+•	Choose Advanced tab
+•	Click on Change
+•	Uncheck the box that reads "Automatically mange paging file size for all drives"
+•	Check the Custom size radio button
+•	Enter the Initial size and Maximum size with the value of the number following the Recommended: at the bottom of the window
+•	Click on the OK buttons to close the Windows, and choose to Restart the computer.
+
+```
+
+
 * Avoid defragmentation: SSDs don't need defragmentation like traditional hard drives. In fact, defragmenting an SSD can cause unnecessary wear and tear. Most operating systems automatically disable defragmentation for SSDs.
 
 
