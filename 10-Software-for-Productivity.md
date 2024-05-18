@@ -17,7 +17,13 @@ I would recommend installation of the following software to kick start on your p
 ### WinSCP
 [WinSCP] is a popular SFTP client and FTP client for Microsoft Windows! Copy file between a local computer and remote servers using FTP, FTPS, SCP, SFTP, WebDAV or S3 file transfer protocols.
 
-
+### Port forwarding in tensorboard
+* Start tensorboard on your server as usual use port 8899
+* Use the following on laptop terminal. This forward 8899 to your laptop's localhost:16006
+```
+ssh -L 16006:127.0.0.1:8899 user@server
+```
+* 
 # Subsystem
 ### Windows Subsystem for Linux
 [The Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/about) lets developers run a GNU/Linux environment -- including most command-line tools, utilities, and applications -- directly on Windows, unmodified, without the overhead of a traditional virtual machine or dualboot setup. You can choose your favorite GNU/Linux distributions from the Microsoft Store, 
